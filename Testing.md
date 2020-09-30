@@ -2,7 +2,7 @@
 The unit tests should be run in a docker container. To run the Python unit tests:
 ```
 cd ${HUNTSMAN_DRP}/docker/testing
-docker-compose up
+docker-compose up --abort-on-container-exit --exit-code-from python_tests
 ```
 Before restarting the unit tests, please type:
 ```
