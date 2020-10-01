@@ -12,6 +12,10 @@ query_results = datatable.query()  # Returns a list of dictionaries
 ```
 query_results = datatable.query(date_start="2020-01-10", date_end="2020-01-15", dataType="flat", filter="g_band")
 ```
+To get a list of filenames that match your query, you can do:
+```
+filename_list = datatable.query_column("filename", **query_kwargs)
+```
 
 ### Processing files
 Processing collections of files is done via a `ButlerRepository` instance, which interfaces with the LSST stack.
