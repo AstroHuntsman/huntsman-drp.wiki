@@ -8,6 +8,10 @@ Before restarting the unit tests, please type:
 ```
 docker-compose down
 ```
+It is also good practice to run this once in a while to prevent excessive storage usage:
+```
+docker volume prune
+```
 These tests will run in the cloud for pull requests to the `develop` branch.
 
 ### Coverage reports
