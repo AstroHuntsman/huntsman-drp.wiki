@@ -12,13 +12,13 @@ Most of the time, the docker services should already be running. If they are not
 cd huntsman-config/conf_files/drp
 git pull
 docker-compose pull
-docker-compose --env_file dccompute3.env up
+docker-compose --env-file dccompute3.env up
 ```
 
 ### Using the DRP
 Once the docker services are running, use the following command to enter an interactive control session:
 ```
-docker exec -it drp-control /bin/bash
+docker exec -it control /bin/bash
 ```
 
 ### Testing
