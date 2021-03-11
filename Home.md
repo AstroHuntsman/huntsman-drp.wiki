@@ -1,14 +1,32 @@
 Welcome to the huntsman-drp wiki!
 
-## Prerequisites for development
-Ensure `docker` and `docker-compose` are installed.
+### Dependencies
+Ensure `docker` and `docker-compose` are installed. You will also need to clone `huntsman-config`:
+```
+git clone https://github.com/AstroHuntsman/huntsman-config
+```
 
-### Environment variables
-The following environment variables must be set for the code to work properly:
-* `HUNTSMAN_DRP` should point to the local `huntsman-drp` repository.
-* `OBS_HUNTSMAN` should point to the local `obs_huntsman` repository. 
-The following environment variables must be set if you intend to make use of astrometry.net:
-* `ASTROMETRY_INDEX_DATA` should point to the local directory containing astrometry.net index files.
-* `ASTROMETRY_INPUT_DATA` should point to the local directory containing files to to be plate solved.
-It can also be useful to mount in the LSST butler directory so that processed files can be examined outside the docker container:
-* `BUTLER_DIRECTORY` should point to a local directory intended to house the LSST butler repository.
+### Starting docker services
+Most of the time, the docker services should already be running. If they are not, run:
+```
+cd huntsman-config/conf_files/drp
+git pull
+docker-compose --env_file dccompute3.env up
+```
+
+### Using the DRP
+Once the docker services are running, use the following command to enter an interactive control session:
+```
+docker exec -it drp-control /bin/bash
+```
+
+### Testing
+
+If you want to test local changes to either `huntsman-drp` or `obs_huntsman`, set the following environment variables:
+- `HUNTSMAN_DRP` should point to the local `huntsman-drp` repository.
+- `OBS_HUNTSMAN` should point to the local `obs_huntsman` repository.
+
+Then run:
+```
+bash ${HUNTSMAN_DRP}/scripts/testing/run-local.tests.sh
+```
