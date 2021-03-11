@@ -29,5 +29,5 @@ If you want to test local changes to either `huntsman-drp` or `obs_huntsman`, se
 
 Then run:
 ```
-bash ${HUNTSMAN_DRP}/scripts/testing/run-local.tests.sh
+bash ${HUNTSMAN_DRP}/scripts/testing/run-local-tests.sh
 ```
