@@ -9,3 +9,5 @@ table.delete_many(documents)
 
 assert not table.find()
 ``` 
+
+This will not affect the raw FITS images.
