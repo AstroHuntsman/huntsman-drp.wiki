@@ -5,9 +5,9 @@ from huntsman.drp.collection import RawExposureCollection
 
 col = RawExposureCollection()
 documents = col.find()
-col.delete_many(documents)
+col.delete_many(documents)  # May take some time
 
-assert not table.find()
+assert not col.find()
 ``` 
 
 This will not affect the raw FITS images.
