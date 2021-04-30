@@ -5,7 +5,7 @@ from huntsman.drp.collection import RawExposureCollection
 
 col = RawExposureCollection()
 documents = col.find()
-col.delete_many(documents)  # May take some time
+col.delete_many(documents, force=True)  # May take some time
 
 assert not col.find()
 ``` 
