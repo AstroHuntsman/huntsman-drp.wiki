@@ -14,11 +14,5 @@ This will not affect the raw FITS images.
 
 It may also be necessary to remove metrics from the collection (e.g. to trigger them to be reprocessed). This can be done like this:
 ```
-from huntsman.drp.collection import RawExposureCollection
-col = RawExposureCollection()
-
-for doc in col.find():
-    with suppress(KeyError):
-        del doc["metrics"]["calexp"]
-        col.replace_one(doc, doc)
+col.clear_calexp_metrics()
 ```
