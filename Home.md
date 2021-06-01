@@ -1,6 +1,6 @@
 ### Introduction
 
-`huntsman-drp` is an automated data reduction pipeline for the Huntsman telescope. The DRP uses a `mongoDB` database to store all metadata for both raw and calibrated files. This database should not be accessed directly, but through the `huntsman-drp` API. 
+`huntsman-drp` is an automated data reduction pipeline for the Huntsman telescope. At the heart of the DRP is a `mongoDB` database, which is used to store all metadata for both raw and calibrated files. This database should not be accessed directly, but rather through the `huntsman-drp` API. This enforces standardisation and integrity of the database.
 
 There are several docker services associated with the DRP, which perform the following tasks automatically:
 
