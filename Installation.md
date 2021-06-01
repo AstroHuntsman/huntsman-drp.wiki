@@ -7,5 +7,6 @@ Modify an example `.env` file from `huntsman-config/conf_files/drp` as required 
 
 Pull the docker image(s):
 ```
-docker-compose -f huntsman-config/conf_files/drp/docker-compose.yaml --env-file your-env-file.env pull
+cd huntsman-config/conf_files/drp
+docker-compose --env-file your-env-file.env pull
 ```
