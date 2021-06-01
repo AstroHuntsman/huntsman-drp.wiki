@@ -1,10 +1,14 @@
 Welcome to the huntsman-drp wiki!
 
-### Dependencies
-Ensure `docker` and `docker-compose` are installed. You will also need to clone `huntsman-config`:
-```
-git clone https://github.com/AstroHuntsman/huntsman-config
-```
+`huntsman-drp` is designed to be an automated data reduction pipeline for the Huntsman telescope. The DRP uses a `mongoDB` database to store all metadata for both raw and calibrated files. This database should not be accessed directly, but through the `huntsman-drp` API. 
+
+There are several docker services associated with the DRP, which perform the following tasks automatically:
+
+- Ingestion: The processes of adding metadata from new raw FITS images into the `mongoDB` database. 
+
+- Master calib creation: The process of creating master calibration frames (biases, darks and flats) when new raw calibs become available.
+
+- Data quality monitoring: The gathering and storing of data quality metrics from calibrated images, like the PSF FWHM and magnitude zero point.
 
 ### Starting docker services
 Most of the time, the docker services should already be running. If they are not, run:
