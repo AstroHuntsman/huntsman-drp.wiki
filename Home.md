@@ -1,12 +1,14 @@
+### Introduction
+
 `huntsman-drp` is an automated data reduction pipeline for the Huntsman telescope. The DRP uses a `mongoDB` database to store all metadata for both raw and calibrated files. This database should not be accessed directly, but through the `huntsman-drp` API. 
 
 There are several docker services associated with the DRP, which perform the following tasks automatically:
 
-- Ingestion: The processes of identifying new raw FITS images and adding their metadata to the `mongoDB` database. 
+- **Ingestion**: The processes of identifying new raw FITS images and adding their metadata to the `mongoDB` database. 
 
-- Master calib creation: The process of creating master calibration frames (biases, darks and flats) when new raw calibs become available.
+- **Master calib creation**: The process of creating master calibration frames (biases, darks and flats) when new raw calibs become available.
 
-- Data quality monitoring: The gathering and storing of data quality metrics from calibrated images, like the PSF FWHM and magnitude zero point.
+- **Data quality monitoring**: The gathering and storing of data quality metrics from calibrated images, like the PSF FWHM and magnitude zero point.
 
 The DRP can also be used for making reduced coadd datasets of specific targets using a highly configurable `DataReduction` class, which is configured using a single configuration file specific to the reduction.
 
