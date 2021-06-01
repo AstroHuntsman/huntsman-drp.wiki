@@ -10,7 +10,7 @@ There are several docker services associated with the DRP, which perform the fol
 
 - **Data quality monitoring**: The gathering and storing of data quality metrics from calibrated images, like the PSF FWHM and magnitude zero point.
 
-The DRP can also be used for making reduced coadd datasets of specific targets using a highly configurable `DataReduction` class, which is configured using a single configuration file specific to the reduction.
+The DRP can also be used for making reduced coadd datasets of specific targets using a highly configurable `DataReduction` class, which is configured using a single configuration file specific to the reduction. More information can be found [here](https://github.com/AstroHuntsman/huntsman-drp/wiki/Data-Reduction).
 
 ### Starting docker services
 Most of the time, the docker services should already be running. If they are not, run:
