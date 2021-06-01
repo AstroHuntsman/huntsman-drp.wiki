@@ -3,8 +3,8 @@ Sometimes it is necessary to rebuild the data archive (i.e. remove all documents
 ```
 from huntsman.drp.collection import RawExposureCollection
 
-col = RawExposureCollection()
-col.delete_all(documents, really=True)  # May take some time
+raw = RawExposureCollection()
+raw.delete_all(documents, really=True)  # May take some time
 
 assert not col.find()
 ``` 
@@ -14,5 +14,5 @@ This will not affect the raw FITS images.
 
 It may also be necessary to remove metrics from the collection (e.g. to trigger them to be reprocessed). This can be done like this:
 ```
-col.clear_calexp_metrics()
+raw.clear_calexp_metrics()
 ```
