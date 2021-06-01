@@ -29,3 +29,9 @@ All `huntsman-drp` collection objects support the basic `mongoDB` operations, e.
 docs = raw.find({"dataType": "science"}, date_start="2021-05-14")
 ```
 
+The first argument to the `find` operation is the "document filter". This is a python dictionary that is used to match with other documents in the collection. Only matching documents are returned.
+
+In the above code snippet, `docs` is a list of `huntsman.drp.document.RawExposureDocument`, which behave very similarly to python dictionaries.
+
+## Advanced queries
+Conditional operators etc. TBD.
