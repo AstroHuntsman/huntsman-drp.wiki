@@ -21,7 +21,6 @@ docker-compose pull
 docker-compose --env-file dccompute3.env up
 ```
 
-### Using the DRP
 Once the docker services are running, use the following command to enter an interactive control session:
 ```
 docker exec -it hunts-drp-control /bin/bash
