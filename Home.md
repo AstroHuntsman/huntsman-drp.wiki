@@ -6,7 +6,7 @@ At the heart of the DRP is a `mongoDB` database, which is used to store all meta
 
 There are several docker services associated with the DRP, which perform the following tasks automatically:
 
-- **Ingestion**: The processes of identifying new raw FITS images and adding their metadata to the `mongoDB` database. 
+- **Ingestion**: The processes of identifying new raw FITS images and adding their metadata to the `mongoDB` database. Currently, the astrometric calibration (WCS) is also performed here. 
 
 - **Master calib creation**: The process of creating master calibration frames (biases, darks and flats) when new raw calibs become available and inserting their metadata into the database.
 
