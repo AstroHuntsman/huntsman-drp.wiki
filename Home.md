@@ -8,7 +8,7 @@ There are several docker services associated with the DRP, which perform the fol
 
 - **Ingestion**: The processes of identifying new raw FITS images and adding their metadata to the `mongoDB` database. 
 
-- **Master calib creation**: The process of creating master calibration frames (biases, darks and flats) when new raw calibs become available.
+- **Master calib creation**: The process of creating master calibration frames (biases, darks and flats) when new raw calibs become available and inserting their metadata into the database.
 
 - **Data quality monitoring**: The gathering and storing of data quality metrics from calibrated images, like the PSF FWHM and magnitude zero point.
 
