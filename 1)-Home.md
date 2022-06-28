@@ -19,7 +19,7 @@ Most of the time, the docker services should already be running. If they are not
 ```
 cd huntsman-config/conf_files/drp
 git pull
-docker-compose pull
+docker-compose --env-file dccompute3.env pull
 docker-compose --env-file dccompute3.env up
 ```
 
