@@ -26,7 +26,7 @@ ec = ExposureCollection()
 All `huntsman-drp` collection objects support the basic `mongoDB` operations, e.g. `find`, `insert`, `update` and `delete`. However they facilitate simplified querying, e.g.:
 
 ```
-docs = raw.find({"dataType": "science"}, date_start="2021-05-14")
+docs = ec.find({"dataType": "science"}, date_start="2021-05-14")
 ```
 
 The first argument to the `find` operation is the "document filter". This is a python dictionary that is used to match with other documents in the collection. Only matching documents are returned.
