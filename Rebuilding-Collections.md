@@ -1,10 +1,10 @@
 Sometimes it is necessary to rebuild the data archive (i.e. remove all documents from the raw exposure table) e.g. after a major update. If you are sure you want to do this, do the following:
 
 ```
-from huntsman.drp.collection import RawExposureCollection
+from huntsman.drp.collection import ExposureCollection
 
-raw = RawExposureCollection()
-raw.delete_all(documents, really=True)  # May take some time
+ec = ExposureCollection()
+ec.delete_all(documents, really=True)  # May take some time
 
 assert not col.find()
 ``` 
@@ -14,5 +14,5 @@ This will not affect the raw FITS images.
 
 It may also be necessary to remove metrics from the collection (e.g. to trigger them to be reprocessed). This can be done like this:
 ```
-raw.clear_calexp_metrics()
+ec.clear_calexp_metrics()
 ```
